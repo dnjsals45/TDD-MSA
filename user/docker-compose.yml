@@ -1,0 +1,12 @@
+services:
+  postgresql-database:
+    container_name: tdd-user-db
+    image: postgres:17
+    restart: always
+    environment:
+      POSTGRES_USER: test-user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: tdd-user-db
+      TZ: Asia/Seoul
+    ports:
+      - "5455:5432"

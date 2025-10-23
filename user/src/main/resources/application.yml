@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: tdd-user-service
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+  datasource:
+    url: jdbc:postgresql://localhost:5455/tdd-user-db
+    username: test-user
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+server:
+  port: 8763
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+    org.hibernate.type.descriptor.sql.BasicBinder: trace
